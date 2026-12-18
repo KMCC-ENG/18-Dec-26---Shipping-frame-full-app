@@ -1,0 +1,48 @@
+[data-testid="stMainBlockContainer"]:has(.lug-heading){max-width:1530px;padding-left:clamp(1.2rem,3vw,3.7rem);padding-right:clamp(1.2rem,3vw,3.7rem);padding-bottom:3rem}
+[data-testid="stSidebar"]:has(.st-key-lug_calculate){min-width:388px;max-width:410px}
+[data-testid="stSidebarUserContent"]:has(.st-key-lug_calculate){padding:1.1rem 1.2rem}
+[data-testid="stSidebar"]:has(.st-key-lug_calculate) [data-testid="stVerticalBlock"]{gap:.76rem}
+[data-testid="stSidebar"]:has(.st-key-lug_calculate) h3{font-size:1.15rem;letter-spacing:-.025em;padding:.15rem 0}
+[data-testid="stSidebar"]:has(.st-key-lug_calculate) [data-baseweb="tab-list"] {gap:1rem}
+[data-testid="stSidebar"]:has(.st-key-lug_calculate) [data-testid="stWidgetLabel"] p{font-size:.855rem}
+[data-testid="stSidebar"]:has(.st-key-lug_calculate) [data-testid="stCaptionContainer"] p{color:#445e75;line-height:1.43}
+.st-key-lug_calculate button {min-height:2.85rem;font-weight:600}
+.lug-heading{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.lug-heading h1{color:#12304a;font-size:clamp(1.65rem,2.3vw,2.2rem);padding:0!important;margin:0!important;line-height:1.2;letter-spacing:-.04em}
+.lug-heading p,.lug-foot{font-size:.9rem;margin:.28rem 0;color:#4e6980}
+.lug-standard,.lug-chip{background:#e8f1fc;color:#225996;border-radius:6px;font-weight:650;font-size:.78rem;display:inline-block;letter-spacing:.02em;padding:.27rem .58rem}
+.lug-summary{padding:clamp(.9rem,1.3vw,1.3rem);border:1px solid #d7e3ed;border-radius:12px;background:white;color:#143149;font-variant-numeric:tabular-nums;min-height:100%}
+.lug-mini{font-size:.75rem!important;font-weight:700;color:#466580;letter-spacing:.085em;text-transform:uppercase}
+.lug-value{font-size:clamp(1.55rem,2.3vw,2.3rem);letter-spacing:-.04em;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+.lug-summary .lug-key{font-size:.91rem;color:#35516a;line-height:1.4;margin-bottom:.45rem}
+.lug-summary .lug-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;column-gap:.75em;row-gap:.18rem;font-size:.9rem;line-height:1.42;padding:.53rem 0;border-top:1px solid #e2eaf1}
+.lug-row span{color:#516b82}
+.lug-row strong{overflow-wrap:anywhere}
+.lug-chip.pass{color:#076052;background:#daf3ec}
+.lug-chip.fail{color:#a82131;background:#fde4e8}
+.lug-chip.review{color:#864504;background:#fff0d7}
+.lug-meter{background:#e6edf4;border-radius:3px;height:7px;overflow:hidden;min-width:60px}
+.lug-meter i{display:block;height:100%;background:#168475;border-radius:3px}
+.lug-meter i.fail{background:#bd354b}
+.lug-gap{margin:.46rem 0 1rem}
+.lug-small-head{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-bottom:.7rem}
+.lug-checklist{margin:.8rem 0}
+.lug-checklist .lug-row{gap:.55rem;justify-content:start;flex-wrap:nowrap;padding:.65rem 0;align-items:baseline}
+.lug-checklist .mark{font-size:.76rem;line-height:1.52;width:1.15rem;text-align:center;background:#e7effa;color:#275b91;font-weight:700;border-radius:50%}
+.lug-checklist .done{background:#dcf4ec;color:#0f695d}
+.lug-wrap{overflow-x:auto}
+.lug-wrap table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:.91rem!important;line-height:1.42;white-space:nowrap}
+.lug-wrap :is(td,th){border:0!important;padding:.61rem .68rem!important;text-align:right;border-bottom:1px solid #deE6ee!important}
+.lug-wrap :is(td,th):first-child{text-align:left}
+.lug-wrap th{color:#37566e!important;background:#edf3f9!important;font-weight:600!important}
+.lug-wrap tr.critical{background:#eff8f7;color:#173f46;font-weight:600}
+.lug-wrap tr.exceeded{background:#fff3f3}
+.lug-wrap .lug-bar{width:18%}
+.lug-result-lead{color:#284c6b;font-size:.97rem}
+.lug-warning{padding:.7rem 1.1rem;border-radius:7px;border-left:3px solid #c77818;background:#fff8eb;color:#704513;font-size:.9rem}
+.lug-warning ul{margin:.1rem 0 .1rem 1.1rem!important;padding:0}
+.lug-warning li{margin:0!important}
+.lug-warning.fail{color:#822337;background:#fff2f3;border-color:#c44c5c}
+@media(max-width:850px){[data-testid="stSidebar"]:has(.st-key-lug_calculate){min-width:0;max-width:95vw}.lug-standard{font-size:.72rem}}
+.lug-steps td:nth-child(2),.lug-steps th:nth-child(2){text-align:left;white-space:normal;min-width:15rem;color:#395875}
+.lug-steps tbody tr:nth-last-child(-n+2){background:#eef6fc;font-weight:600}

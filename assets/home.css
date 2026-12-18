@@ -1,0 +1,102 @@
+[data-testid="stMainBlockContainer"]:has(.st-key-suite_homepage) {
+    max-width: 84rem;
+    padding: clamp(4.2rem, 8vh, 6rem) clamp(1.2rem, 4.5vw, 4rem) 2.5rem;
+}
+.st-key-suite_homepage h1 {
+    color: #10243a;
+    font-family: Inter, "Segoe UI", sans-serif;
+    font-weight: 720;
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+}
+.st-key-calculator_grid [class*="st-key-open_"] button {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 100%;
+    min-height: clamp(10.4rem, 13.75vw, 11.75rem);
+    padding: 1rem 2.05rem 0 1.15rem;
+    overflow: hidden;
+    border: 1px solid #80a7ca;
+    border-radius: 10px;
+    background: linear-gradient(145deg, #eff8ff, #e2f1fc);
+    color: #122d48;
+    text-align: left;
+    transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+.st-key-calculator_grid [class*="st-key-open_"] button p {
+    display: block;
+    margin: 0;
+    max-width: 9em;
+    color: inherit;
+    font-family: Inter, "Segoe UI", sans-serif;
+    font-size: clamp(1.025rem, 1.37vw, 1.24rem);
+    font-weight: 700;
+    line-height: 1.22;
+    letter-spacing: -0.025em;
+    text-align: left;
+    white-space: normal;
+    text-wrap: balance;
+}
+.st-key-calculator_grid [class*="st-key-open_"] button > div,
+.st-key-calculator_grid [class*="st-key-open_"] button [data-testid="stMarkdownContainer"] {
+    width: 100%;
+}
+.st-key-calculator_grid [class*="st-key-open_"] button::before {
+    content: "";
+    position: absolute;
+    inset: 43% 9% 11%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    pointer-events: none;
+}
+.st-key-calculator_grid [class*="st-key-open_"] button::after {
+    content: "";
+    position: absolute;
+    top: 1.5rem;
+    right: 1.15rem;
+    width: .49rem;
+    height: .49rem;
+    border-top: 2px solid #245d95;
+    border-right: 2px solid #245d95;
+    transform: rotate(45deg);
+    pointer-events: none;
+}
+.st-key-calculator_grid [class*="st-key-open_"] button:hover,
+.st-key-calculator_grid [class*="st-key-open_"] button:focus-visible {
+    border-color: #195998;
+    box-shadow: 0 3px 12px #123c6424;
+    color: #10243a;
+}
+.st-key-calculator_grid [class*="st-key-open_"] button:focus-visible {
+    outline: 3px solid #2463aa;
+    outline-offset: 3px;
+}
+@media (min-width: 641px) and (max-width: 1040px) {
+    .st-key-calculator_grid [data-testid="stColumn"] {
+        flex: 1 1 calc(50% - 1.2rem);
+        min-width: 0;
+        width: calc(50% - 1.2rem);
+    }
+}
+@media (max-width: 640px) {
+    .st-key-calculator_grid [data-testid="stColumn"] {
+        width: 100%;
+        flex: 1 1 100%;
+        min-width: 0;
+    }
+    .st-key-calculator_grid [class*="st-key-open_"] button {
+        align-items: center;
+        min-height: 5.75rem;
+        padding: .8rem 46% .8rem 1rem;
+    }
+    .st-key-calculator_grid [class*="st-key-open_"] button::before {
+        inset: 15% 12% 15% 57%;
+    }
+    .st-key-calculator_grid [class*="st-key-open_"] button::after {
+        top: calc(50% - 0.28rem);
+        right: 5%;
+    }
+}

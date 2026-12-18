@@ -1,0 +1,27 @@
+/* Keep full-width labels, field focus and the step controls in the same row. */
+[class*="st-key-numeric_"] {
+    position:relative;
+    gap:0 !important;
+}
+[class*="st-key-numeric_"] input:not(:disabled) {
+    padding-right:3.2rem !important;
+    padding-left:.55rem !important;
+    font-variant-numeric:tabular-nums;
+}
+[class*="st-key-stepper_"] {
+    position:absolute !important;
+    inset:auto .18rem .13rem auto;
+    width:auto !important;
+    gap:0 !important;
+    flex-wrap:nowrap !important;
+}
+[class*="st-key-stepper_"] button {
+    min-height:2rem !important;
+    min-width:1.4rem !important;
+    height:2rem;
+    width:1.4rem;
+    padding:0 !important;
+    color:#49617b;
+    font-size:1.1rem;
+}
+[class*="st-key-stepper_"] button:hover { background:#dee9f4; color:#154e7c; }

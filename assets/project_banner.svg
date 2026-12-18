@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" viewBox="0 0 420 180" fill="none" stroke="#88c7ec" stroke-width="1.8">
+    <defs>
+      <g id="rail">
+        <path d="M42 0h319v14H42z M42 9h319 M46 14v4h311v-4"/>
+        <path d="M61 0v-23a10 10 0 0 1 20 0V0m241 0v-23a10 10 0 0 1 20 0V0"/>
+        <circle cx="71" cy="-22" r="4.5"/><circle cx="332" cy="-22" r="4.5"/>
+      </g>
+      <g id="pipe"><circle r="24"/><circle r="19"/>
+        <path d="M-30 0h60 M0-30v60" stroke-dasharray="12 3 2 3" stroke-width="1" /></g>
+      <g id="bolt"><rect x="-2" y="40" width="4" height="85"/>
+        <path d="M-6 46h12v8H-6z M-7 55h14 M-6 125h12v8H-6z"/></g>
+    </defs>
+    <g transform="translate(5,7)">
+      <use href="#rail" x="0" y="54"/>
+      <use href="#pipe" x="110" y="89"/><use href="#pipe" x="171" y="89"/>
+      <use href="#pipe" x="232" y="89"/><use href="#pipe" x="293" y="89"/>
+      <path d="M42 106h319v18H42z M42 114h319 M42 119h319"/>
+      <use href="#bolt" x="52"/><use href="#bolt" x="201.5"/><use href="#bolt" x="351"/>
+      <g stroke-width="1.1"><path d="M42 130v31m319-31v31M42 152h319 M37 157l10-10m309 10 10-10M370 54h25m-25 70h25m-9 0V54m-5 5 10-10m-10 80 10-10"/>
+      <path d="M71 13v30M332 13v30" stroke-dasharray="5 3"/></g>
+    </g>
+  </svg>

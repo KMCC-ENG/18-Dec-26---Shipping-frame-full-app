@@ -1,0 +1,52 @@
+[data-testid="stMainBlockContainer"]:has(.st-key-project_landing) {
+  max-width: 74rem;
+  padding: clamp(4rem,10vh,8rem) clamp(1.4rem,5vw,4.5rem) 2.5rem;
+}
+.project-banner {
+  position:relative;
+  isolation:isolate;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:linear-gradient(110deg,#0d2946 30%,#154970);
+  border-radius:16px;
+  min-height:13rem;
+  margin-bottom:.55rem;
+  padding:2.4rem 3.1rem;
+  overflow:hidden;
+}
+.project-banner::before {
+  content:""; position:absolute; inset:0;
+  background-image:linear-gradient(#92cdf221 1px,transparent 1px),linear-gradient(90deg,#92cdf221 1px,transparent 1px);
+  background-size:22px 22px;
+  mask-image:linear-gradient(90deg,transparent 30%,black 90%);
+  z-index:-1;
+}
+.project-intro span,.project-eyebrow,.project-path {
+  font:700 .76rem/1.4 "Segoe UI",sans-serif; letter-spacing:.125em; color:#286095;
+}
+.project-intro span {color:#9bdafd}
+.project-intro h1 {color:white; font-size:clamp(1.9rem,3.2vw,2.8rem); line-height:1.15;letter-spacing:-.035em;padding:.7rem 0!important;margin:0!important}
+.project-intro p {color:#d3e6f6;margin:0}
+.project-banner img {width:39%;margin-right:-.7rem}
+.st-key-new_project_card,.st-key-open_project_card {
+  padding:1.55rem 1.65rem 1.65rem!important;
+  border:1px solid #cad8e6 !important;
+  border-radius:14px !important;
+}
+.st-key-project_landing h3 {font-size:1.35rem;letter-spacing:-.02em;padding:0}
+.st-key-project_landing [data-testid="stFileUploaderDropzone"] {min-height:4.25rem;padding:.65rem}
+.st-key-project_landing [data-testid="stCaptionContainer"] p {font-size:.93rem;color:#48627b}
+.st-key-suite_homepage h1 {margin:0!important;padding:.4rem 0 0!important;font-size:clamp(1.7rem,2.6vw,2.45rem)!important;overflow-wrap:anywhere}
+.project-eyebrow {margin-top:.95rem}
+[class*="st-key-file_"] button {justify-content:flex-start; text-align:left; border-color:#d3e0ea; color:#193f62}
+[class*="st-key-file_"] button p {overflow-wrap:anywhere; text-align:left}
+[class*="st-key-row_"] [data-testid="stPopover"] button {min-width:2.7rem}
+.project-path {letter-spacing:.065em; color:#42648a; overflow-wrap:anywhere}
+.st-key-save_bar {gap:.48rem!important;border-bottom:1px solid #d5e2ec;padding-bottom:.88rem}
+.st-key-save_bar [data-testid="stCaptionContainer"] p {margin:0;color:#4a647a}
+@media (max-width:850px){
+ .project-banner {padding:1.6rem;min-height:11rem}
+ .project-banner img {display:none}
+ .st-key-new_project_card,.st-key-open_project_card {padding:1.15rem!important}
+}
